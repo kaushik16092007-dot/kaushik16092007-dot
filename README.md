@@ -3,9 +3,9 @@
 
 <div align="center">
 
-# Hey, I'm YOUR NAME 👋
+# Hey, I'm Kaushik S 👋
 
-### Electronics & Communication Engineering | Data Science | Developer
+### Electronics & Communication Engineering | Data Science | Student of SRM Institute of science and Technology Trichy
 
 Building intelligent systems by combining
 **Hardware • Software • AI • Innovation**
@@ -90,7 +90,8 @@ Building intelligent systems by combining
 **Tech:** React | JavaScript | Google AI Studio | Gemini API
 
 ---
-
+## Linkedin Profile
+<a href"https://www.linkedin.com/in/kaushik-s-37833835a?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn<a>
 ## 📊 GitHub Statistics
 
 <div align="center">
